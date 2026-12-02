@@ -20,6 +20,7 @@
   },
   "scripts": {
     "test": "cross-env NODE_ENV=test nyc --reporter=text --reporter=html mocha --recursive",
+    "verify:round-bay": "node scripts/verify-round-bay.cjs",
     "build": "rollup -c  --bundleConfigAsCjs"
   },
   "publishConfig": {
